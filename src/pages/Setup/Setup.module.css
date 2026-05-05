@@ -1,0 +1,72 @@
+.content {
+  --background: #f8f9fa;
+}
+
+.section {
+  margin: 1.5rem 1rem 0;
+  background: white;
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.sectionTitle {
+  margin: 0 0 1rem;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #333;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.segment {
+  --background: #f0f0f0;
+  border-radius: 8px;
+}
+
+.radioList {
+  background: transparent;
+}
+
+.nameItem {
+  --background: #f8f9fa;
+  --border-radius: 8px;
+  margin-bottom: 0.5rem;
+  border-radius: 8px;
+}
+
+.colorDot {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  margin-right: 12px;
+  flex-shrink: 0;
+}
+
+.nameInput {
+  --padding-start: 8px;
+}
+
+.startArea {
+  padding: 2rem 1rem;
+}
+
+.startBtn {
+  --background: linear-gradient(135deg, #e74c3c, #c0392b);
+  --border-radius: 12px;
+  font-size: 1.2rem;
+  font-weight: 700;
+  height: 56px;
+}
+
+@media (prefers-color-scheme: dark) {
+  .content {
+    --background: #1a1a1a;
+  }
+  .section {
+    background: #2a2a2a;
+  }
+  .sectionTitle {
+    color: #eee;
+  }
+}

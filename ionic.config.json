@@ -1,0 +1,7 @@
+{
+  "name": "ludo",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}

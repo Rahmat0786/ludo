@@ -1,0 +1,82 @@
+.content {
+  --background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 2rem;
+  gap: 2rem;
+}
+
+.logoArea {
+  text-align: center;
+}
+
+.ludoTitle {
+  font-size: 5rem;
+  font-weight: 900;
+  letter-spacing: 0.1em;
+  text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.5);
+  line-height: 1;
+}
+
+.ludoTitle span {
+  display: inline-block;
+  animation: bounce 1s ease-in-out infinite alternate;
+}
+
+.ludoTitle .l { animation-delay: 0s; }
+.ludoTitle .u { animation-delay: 0.1s; }
+.ludoTitle .d { animation-delay: 0.2s; }
+.ludoTitle .o { animation-delay: 0.3s; }
+
+@keyframes bounce {
+  from { transform: translateY(0); }
+  to { transform: translateY(-10px); }
+}
+
+.subtitle {
+  color: #aaa;
+  font-size: 1.1rem;
+  margin-top: 0.5rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.dicePreview {
+  font-size: 5rem;
+  animation: spin 4s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotateY(0deg); }
+  100% { transform: rotateY(360deg); }
+}
+
+.buttons {
+  width: 100%;
+  max-width: 320px;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.playBtn {
+  --background: linear-gradient(135deg, #e74c3c, #c0392b);
+  --border-radius: 12px;
+  font-size: 1.2rem;
+  font-weight: 700;
+  height: 56px;
+}
+
+.rulesBtn {
+  --border-radius: 12px;
+  --color: #fff;
+  --border-color: rgba(255,255,255,0.5);
+  font-size: 1rem;
+  height: 48px;
+}

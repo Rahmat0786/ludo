@@ -1,0 +1,71 @@
+.content {
+  --background: #1a1a2e;
+}
+
+.gameLayout {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  max-height: 100dvh;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem 1rem;
+  border-bottom: 2px solid;
+  background: rgba(255,255,255,0.05);
+  flex-shrink: 0;
+}
+
+.backBtn {
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 1.5rem;
+  cursor: pointer;
+  padding: 4px 8px;
+}
+
+.headerTitle {
+  font-size: 1.4rem;
+  font-weight: 900;
+  letter-spacing: 0.2em;
+}
+
+.turnBadge {
+  padding: 4px 12px;
+  border-radius: 20px;
+  color: white;
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.boardArea {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+  overflow: hidden;
+}
+
+.bottomArea {
+  flex-shrink: 0;
+}
+
+.diceArea {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem 1.5rem;
+  background: rgba(255,255,255,0.05);
+}
+
+.diceInstruction {
+  color: rgba(255,255,255,0.8);
+  font-size: 0.85rem;
+  max-width: 60%;
+  line-height: 1.3;
+}
